@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@quasar/extras": "^1.0.0",
-    "aws-amplify": "^1.2.4",
+    "aws-amplify": "^6.16.2",
     "aws-amplify-vue": "^0.3.3",
     "aws-appsync": "^3.0.2",
     "graphql": "^14.5.8",
